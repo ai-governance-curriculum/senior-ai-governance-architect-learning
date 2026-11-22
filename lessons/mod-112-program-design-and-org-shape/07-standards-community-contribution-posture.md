@@ -38,7 +38,7 @@ The following bodies are the ones most relevant to the senior AI governance arch
 
 **Posture positioning at the level-50 architect.** Level 2 (member with attendance via national TAG) is the baseline for enterprises with material AI-governance ambition. Level 3 (active contributor) is defensible where the enterprise's programme composes with several SC 42 documents and the architect has capacity for the commitment. Level 4 (leadership) is a small-set posture the enterprise adopts where it has strategic interest and a senior representative with multi-year continuity — typically the head-of-AI-governance or a delegated senior architect.
 
-`<!-- needs-research: verify the current active working groups in ISO/IEC JTC 1/SC 42 at authoring date; the committee's structure is evolving and specific working-group titles change across cycles -->`
+At authoring date SC 42 operates five working groups — WG 1 (foundational standards), WG 2 (data), WG 3 (trustworthiness), WG 4 (use cases and applications), and WG 5 (computational approaches and computational characteristics of AI systems) — plus joint working groups with SC 7 (testing of AI-based systems), ISO/TC 215 (AI-enabled health informatics), ISO/TC 37 (natural language processing), ISO/CASCO (conformity-assessment schemes), and ISO/TC 68 (AI in financial services). The committee's structure continues to evolve; architects consult the IEC SC 42 dashboard for the current group list before selecting a participation target.
 
 ### CEN-CENELEC JTC 21 — European AI standardization
 
@@ -50,7 +50,7 @@ The following bodies are the ones most relevant to the senior AI governance arch
 
 **Posture positioning at the level-50 architect.** Level 2 baseline for enterprises with material EU AI Act exposure. Level 3 (active contributor) where the enterprise's EU AI Act exposure is central and the architect has capacity. Level 4 rarely — the commitment is heavy and the seniority requirement is strict.
 
-`<!-- needs-research: verify current JTC 21 work programme, its harmonised-standard drafting status, and the national mirror committees' access at authoring date; the programme is under active development and its structure and outputs are evolving -->`
+At authoring date JTC 21 (established 1 June 2021) operates five working groups spanning a work programme of roughly 35 deliverables, with the first harmonised standard — EN 18286:2026 — cited by Implementing Decision (EU) 2026/2274 and additional prioritised deliverables targeted through late 2026. Access remains through the enterprise's national mirror committee at a CEN/CENELEC member body; architects consult CEN-CENELEC's AI topic pages and the JTC 21 standards tracker for the current programme and drafting status.
 
 ### IEEE 7000-series and IEEE Standards Association AI work
 
@@ -60,7 +60,7 @@ The following bodies are the ones most relevant to the senior AI governance arch
 
 **Posture positioning at the level-50 architect.** Level 1 (observer) is the baseline for enterprises whose ethics-review discipline is composed from the ISO family and the OECD AI Principles. Level 2 (member) where the enterprise's ethics-review discipline meaningfully composes IEEE 7000-series. Level 3+ where the enterprise's product surface is directly composed against a specific IEEE standard (e.g., IEEE 7001 for autonomous-system transparency where autonomous systems are in the product portfolio).
 
-`<!-- needs-research: verify current IEEE 7000-series status and adjacent IEEE SA AI work programme at authoring date; the series is being extended and specific standards are moving through revision cycles -->`
+At authoring date the IEEE 7000-series spans approximately 29 projects — published standards include IEEE 7000-2021 (ethical system design process), IEEE 7001-2021 (transparency of autonomous systems), IEEE 7003-2024 (algorithmic bias considerations), IEEE 7010-2020 (well-being metrics), and IEEE 7012-2025 (machine-readable privacy) — with additional standards in revision or draft and the IEEE CertifAIEd certification programme running alongside. Architects consult the IEEE SA initiatives dashboard for the current status of individual drafts.
 
 ### NIST public workshops and the AI RMF public engagement
 

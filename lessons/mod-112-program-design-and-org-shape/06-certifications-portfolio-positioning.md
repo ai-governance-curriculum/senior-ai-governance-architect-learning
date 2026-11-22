@@ -23,7 +23,7 @@ The four categories are not exclusive. AIGP is load-bearing for AI-governance se
 
 ### IAPP Artificial Intelligence Governance Professional (AIGP)
 
-**What it is.** The IAPP's AI-governance credential. Body of knowledge covers AI foundations, AI-specific law and policy, AI risk and controls, and AI operational lifecycle. Publication history — the credential was launched in 2023 in response to the AI-governance labour market's growth. `<!-- needs-research: verify the current AIGP body of knowledge and exam version at authoring date; the credential's content evolves faster than the classical IAPP credentials -->`
+**What it is.** The IAPP's AI-governance credential. Launched in 2023 in response to the AI-governance labour market's growth. The body of knowledge was restructured from seven domains to four in February 2025 and updated to version 2.1 effective 2 February 2026; the four domains are AI foundations, how laws / standards / frameworks apply to AI, governing AI development, and governing AI deployment and use. Candidates should always confirm the current version against the IAPP's published exam blueprint, as the credential's content evolves faster than the classical IAPP credentials.
 
 **Why it is load-bearing.** AIGP has become the closest thing the AI-governance labour market has to a shared vocabulary credential. Senior AI-governance architect postings at mid- and large-enterprise scale name it explicitly or list it as strongly preferred. The credential's coverage is broad — it does not go as deep on any single framework as ISO 42001 Lead Implementer or a sector-specific credential — but its breadth is what makes it load-bearing: it signals the candidate has an AI-governance-specific framework of mind, not just a privacy or security background retitled.
 
@@ -33,7 +33,7 @@ The four categories are not exclusive. AIGP is load-bearing for AI-governance se
 
 ### ISO/IEC 42001 Lead Implementer
 
-**What it is.** A Lead Implementer credential is a training-and-exam pattern common across ISO management-system standards (27001 Lead Implementer, 22301 Lead Implementer, etc.) offered by multiple accredited training providers. The 42001 Lead Implementer is the AI-management-system variant: preparing an enterprise's AIMS to be implemented and to be certification-ready. `<!-- needs-research: verify the accreditation shape and training-provider landscape for ISO/IEC 42001 Lead Implementer — accreditation is offered by multiple providers under different accreditation regimes and the market's shape is evolving -->`
+**What it is.** A Lead Implementer credential is a training-and-exam pattern common across ISO management-system standards (27001 Lead Implementer, 22301 Lead Implementer, etc.) offered by multiple training providers whose personnel-certification bodies are accredited under ISO/IEC 17024. The 42001 Lead Implementer is the AI-management-system variant: preparing an enterprise's AIMS to be implemented and to be certification-ready. Provider shape is plural — PECB (accredited under ISO/IEC 17024 by UKAS, IAS, and COFRAC; schedule explicitly lists ISO/IEC 42001 Lead Implementer and Lead Auditor), BSI, IRCA-approved, Exemplar Global-approved, and CIS (IRMCB-accredited) are among the training-provider families — and the market's shape continues to evolve; candidates should confirm each provider's current accreditation status before enrolling.
 
 **Why it is load-bearing for level-50 architects targeting AIMS-implementing enterprises.** The AIMS (mod-105) is one of the level-50's six deliverable classes; enterprises pursuing ISO/IEC 42001 certification expect the seat implementing the AIMS to hold or be developing the Lead Implementer credential. For architects at enterprises not pursuing 42001 certification, the credential is less load-bearing — but at senior levels the market expectation is that certification-readiness is on the horizon even where it is not immediate.
 
@@ -55,7 +55,7 @@ The four categories are not exclusive. AIGP is load-bearing for AI-governance se
 
 ### ForHumanity Independent AI Audit / Assurance Standard (IAAIS) — FHCA credentials
 
-**What it is.** ForHumanity is a non-profit that publishes an Independent AI Audit / Assurance Standard (IAAIS) and accredits individual auditors (FHCA — ForHumanity Certified Auditor) against defined subject-matter areas — algorithmic bias auditing, algorithmic system audit, EU AI Act implementation, and adjacent areas. `<!-- needs-research: verify the current FHCA subject-matter areas and the specific accreditation designations offered at authoring date -->`
+**What it is.** ForHumanity is a non-profit that publishes an Independent AI Audit / Assurance Standard (IAAIS) and credentials individual auditors (FHCA — ForHumanity Certified Auditor). The Foundations of IAAIS course is a prerequisite to every FHCA designation; specialised FHCA designations cover subject-matter areas including GDPR, Children's Code, NYC AEDT bias audit, EU AI Act, Digital Services Act, cybersecurity, and India DPDPA (among others — ForHumanity publishes the current list via its ForHumanity University catalog, which candidates should consult for the currently-offered designations).
 
 **Why it is optional signal for the level-50 architect.** ForHumanity's credentials are recognised by specific jurisdictions (notably in the New York City Local Law 144 context for bias-audit qualifications) and by parts of the AI-audit market. Where the architect's path composes with independent-audit or bias-audit work — particularly under NYC LL144 or adjacent regimes that require or recognise independent AI audits — the credential becomes closer to load-bearing. Otherwise it is a strong distinguishing signal but not near-universal.
 
@@ -65,7 +65,7 @@ The four categories are not exclusive. AIGP is load-bearing for AI-governance se
 
 ### BABL AI credentials (Algorithm Bias Auditor and adjacent)
 
-**What it is.** BABL AI is a training-and-services organisation offering credentials in AI-audit topics, notably algorithmic bias auditing. Credentials include the Algorithm Bias Auditor designation and adjacent training pathways. `<!-- needs-research: verify current BABL AI credential portfolio at authoring date; the offering has expanded since initial launch -->`
+**What it is.** BABL AI is a training-and-services organisation offering credentials in AI-audit topics. Its flagship AI & Algorithm Auditor Certificate Program covers five core courses (AI and machine learning; algorithmic risk and impact assessments; AI governance and risk management; AI testing and evaluation; algorithm auditing and assurance) plus adjacent training pathways. The offering has expanded since initial launch; candidates should consult BABL AI's current course catalog for the live credential portfolio.
 
 **Why it is optional signal.** BABL AI is respected in the algorithmic-bias-audit community and its training is often cited as strong in the bias-audit-methodology depth. The credential is not near-universal in senior AI-governance architect postings but is distinguishing where the architect's next role composes with bias-audit work, particularly at intersection with HR-tech, credit-decisioning, and adjacent regulated-decision-making applications.
 
@@ -97,7 +97,7 @@ The four categories are not exclusive. AIGP is load-bearing for AI-governance se
 
 ### FDA AI/ML competence — the healthcare-sector-specific competence
 
-**What it is.** Not a credential, but a body of competence recognised in healthcare hiring: familiarity with FDA guidance on AI/ML-enabled medical devices, the Software as a Medical Device (SaMD) framework, and the post-market surveillance obligations for AI-driven clinical decision support. `<!-- needs-research: verify current FDA guidance titles and the framework's evolution at authoring date -->`
+**What it is.** Not a credential, but a body of competence recognised in healthcare hiring: familiarity with FDA guidance on AI/ML-enabled medical devices (notably the December 2024 final guidance "Marketing Submission Recommendations for a Predetermined Change Control Plan (PCCP) for Artificial Intelligence (AI)-Enabled Device Software Functions" and its August 2025 implementation update), the Software as a Medical Device (SaMD) framework, and the post-market surveillance obligations for AI-driven clinical decision support. The framework continues to evolve; candidates should consult FDA's current guidance list for updates.
 
 **Positioning at the level-50.** Load-bearing for healthcare-sector architect seats with SaMD or clinical-decision-support scope; not applicable otherwise.
 
@@ -156,7 +156,7 @@ certifications_portfolio:
     insurance: [ state-insurance-commissioner-model-audit competence (via work history) ]
 
   recertification_and_maintenance:
-    aigp: <IAPP maintenance requirements — CPE cycle>  # <!-- needs-research: current IAPP CPE maintenance cycle for AIGP -->
+    aigp: 20 Continuing Privacy Education (CPE) credits per 2-year certification term plus a USD 250 maintenance fee per term (waived with active IAPP membership); credits are reportable across all held IAPP credentials where the activity is relevant.
     iso_lead_credentials: <accredited-provider maintenance requirements>
     cipp_family: <IAPP maintenance requirements — CPE cycle shared across IAPP credentials>
     isaca_family: <ISACA CPE cycle for CISA / CISM / CRISC>

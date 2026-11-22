@@ -24,7 +24,7 @@ The senior AI governance architect track's role tree names the AI-governance fam
 - First-draft author of AIA / DPIA composed with the CPO/DPO office (mod-105 chapter 04).
 - Owner of the AI inventory freshness (per mod-105 chapter 05 documented-information discipline).
 
-**Enterprise headcount scaling:** typically 2–5 analysts per second-line function at mid-enterprise scale; the hiring plan scales against AI-inventory size and gate throughput, not against total enterprise headcount. `<!-- needs-research: scaling heuristic for governance-analyst headcount against AI inventory size is not standardised; enterprise-specific empirical calibration required -->`
+**Enterprise headcount scaling:** the hiring plan scales against AI-inventory size and gate throughput, not against total enterprise headcount. There is no sector-standardised ratio — enterprises calibrate from their own operational load (inventory-freshness cadence, gate volume, DDQ throughput) rather than from a published benchmark.
 
 **Hire market shape:** the analyst hire market has grown fast since ISO/IEC 42001 publication (2023) and the EU AI Act's adoption (2024). Candidates typically arrive from privacy-programme analyst backgrounds (IAPP CIPP/E, CIPP/US), audit-programme analyst backgrounds (Big Four assurance rotations), and MRM analyst backgrounds (banking-industry model-risk-management functions). AIGP is the emerging must-have credential for the AI-specific specialisation (chapter 06).
 
@@ -41,7 +41,7 @@ The senior AI governance architect track's role tree names the AI-governance fam
 - Quantitative risk-register author (mod-106).
 - Standing rotating advisor to the AI governance council (chapter 01) on items turning on quantitative-risk content.
 
-**Enterprise headcount scaling:** 1 risk-engineer per 5–10 material AI systems in the inventory is a common rough shape; enterprises with concentrated tier-3 / tier-4 exposure carry richer ratios. `<!-- needs-research: risk-engineer-to-material-system ratio is enterprise-specific and unpublished across the sector; verify against enterprise's own historical operational load -->`
+**Enterprise headcount scaling:** no sector-published risk-engineer-to-material-system ratio exists; enterprises calibrate from their own historical operational load (quantification cadence, incident-RCA throughput, independent-fairness-scoring volume). Enterprises with concentrated tier-3 / tier-4 exposure (per mod-109 chapter 02's tiering convention) carry richer ratios.
 
 **Hire market shape:** the risk-engineer hire market composes ML engineering with adversarial-ML research and MRM operational discipline. Candidates arrive from adversarial-ML PhDs, ML-security consulting firms, MRM engineering functions in banking, and the "AI risk" specialisation that has emerged inside cybersecurity consultancy practices. The role packet's ai-risk-engineer curriculum is the reference training track; enterprises composing hiring plans against this operating model point to it.
 
@@ -69,10 +69,10 @@ The senior AI governance architect track's role tree names the AI-governance fam
 
 The parent curriculum carries two related role packets at level 30 that share the "AI evaluation" umbrella at a level below the assurance-methodology `ai-evaluation-engineer` at level 35.
 
-- **`ai-eval-engineer` (level 30)** — evaluation-harness engineering, benchmark-construction, evaluation-tooling development. Builds and runs the evaluation infrastructure the ai-evaluation-engineer (level 35) consumes.
-- **`model-evaluation-engineer` (level 30)** — model-side evaluation, systematic capability evaluation, evaluation-run authorship. The first-line seat that runs evaluation runs the ai-evaluation-engineer (level 35) reviews.
+- **`ai-eval-engineer` (level 30)** — per the parent curriculum (CURRICULUM.md), the AI Engineering family peer covering **application-layer LLM/agent evaluation-engineering** depth. Builds and runs the evaluation infrastructure the ai-evaluation-engineer (level 35) consumes.
+- **`model-evaluation-engineer` (level 30)** — per the parent curriculum, the ML Engineering family peer covering **benchmark / statistical / calibration methodology** depth. The first-line seat that runs the evaluation runs the ai-evaluation-engineer (level 35) reviews.
 
-`<!-- needs-research: verify the exact scope split between ai-eval-engineer (level 30) and model-evaluation-engineer (level 30) role packets in the parent curriculum, as the two seats overlap in the labour market and enterprises may consolidate them under one hire -->`
+In the labour market the two seats are often confused and enterprises may consolidate them under one hire; the parent curriculum's scope split (application-layer vs. benchmark / statistical / calibration) is the defensible disambiguation.
 
 The operating model uses these seats as:
 
@@ -98,7 +98,7 @@ The operating model uses these seats as:
 
 **Enterprise headcount scaling:** typically 1–3 per second-line function; the seat is scarce and its work is deep rather than throughput-scaled. Enterprises without frontier-model or agentic-system exposure may not carry the seat at all; enterprises with material such exposure may carry more.
 
-**Hire market shape:** small and specialised. Candidates arrive from frontier-lab safety teams (Anthropic, OpenAI, DeepMind — often researchers finishing a rotation), AI safety research organisations (METR, Apollo Research, and adjacent), and the small set of AI-safety-oriented practitioners with red-team background. `<!-- needs-research: labour-market sizing of the agentic-safety-engineer supply is not publicly quantified; verify enterprise's likely hire timelines against direct sourcing conversations -->`
+**Hire market shape:** small and specialised. Candidates arrive from frontier-lab safety teams (Anthropic, OpenAI, DeepMind — often researchers finishing a rotation), AI safety research organisations (METR, Apollo Research, and adjacent), and the small set of AI-safety-oriented practitioners with red-team background. The supply is not publicly quantified; enterprises calibrate likely hire timelines from direct sourcing conversations rather than from a market-sizing benchmark.
 
 **Hire-vs-develop-vs-cosource:** cosource is common at this seat because the labour market is thin and the enterprise's need is often intermittent (dangerous-capability evaluation runs at model-release cadence, not weekly). Cosourcing arrangements with frontier-lab safety teams or with organisations like METR, Apollo Research, and adjacent practitioners are the practical path where the enterprise has intermittent need. Hiring for permanent seats is worth doing where the enterprise's frontier-model exposure is continuous.
 

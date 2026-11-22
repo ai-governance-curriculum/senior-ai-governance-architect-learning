@@ -80,7 +80,7 @@ Chapter 05 references the head's emergency authority for change management. The 
 
 ### What the CAO is
 
-The CAO is the enterprise's C-suite executive for AI. The seat is a relatively new one — the market has not converged on a single title (Chief AI Officer, Chief AI and Data Officer, Chief Digital and AI Officer, VP of AI in some enterprise structures) — but the accountability is the same: enterprise AI strategy, P&L alignment for AI initiatives, executive-tier external positioning, and the board's principal AI interface. `<!-- needs-research: verify the labour-market convergence on CAO title as of authoring date; the title landscape is evolving faster than the shape of the seat -->`
+The CAO is the enterprise's C-suite executive for AI. The seat is a relatively new one — the market still carries multiple titles (Chief AI Officer, Chief AI and Data Officer, Chief Digital and AI Officer, Chief Analytics and AI Officer, VP of AI in some enterprise structures) — but the accountability is the same: enterprise AI strategy, P&L alignment for AI initiatives, executive-tier external positioning, and the board's principal AI interface. Adoption has accelerated sharply — IBM's 2026 CEO study reports a CAIO-equivalent seat at roughly three-quarters of surveyed organisations, up from roughly a quarter the prior year — but authority and reporting line vary widely (a minority report directly to the CEO) and the title landscape continues to evolve faster than the shape of the seat.
 
 The seat's four defining features:
 
