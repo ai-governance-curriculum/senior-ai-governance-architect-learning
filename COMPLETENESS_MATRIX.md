@@ -2,7 +2,7 @@
 
 AI Governance Curriculum · Level 50 · [learning](https://github.com/ai-governance-curriculum/senior-ai-governance-architect-learning) · [solutions](https://github.com/ai-governance-curriculum/senior-ai-governance-architect-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -27,7 +27,7 @@ _Generated 2026-11-22 by `aicg org completeness`._
 | `mod-110-monitoring-and-post-market-surveillance-architecture` | ✅ Complete | 36,626 | 6 | 5 | — | 0/5 |
 | `mod-111-grc-for-ai-platform-and-toolchain-architecture` | ✅ Complete | 46,782 | 7 | 5 | — | 0/5 |
 | `mod-112-program-design-and-org-shape` | ✅ Complete | 49,628 | 8 | 7 | — | 0/7 |
-| `mod-113-sector-and-jurisdiction-blueprints` | ✅ Complete | 59,850 | 8 | 5 | — | 0/5 |
+| `mod-113-sector-and-jurisdiction-blueprints` | ✅ Complete | 59,873 | 8 | 5 | — | 0/5 |
 
 ## How this is calculated
 
